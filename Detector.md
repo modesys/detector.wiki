@@ -2,7 +2,7 @@ Welcome to the Detector wiki!
 
 ![detector](/home/emanuele/Pictures/detector.png)
 
-file:///home/emanuele/Pictures/detector.png
+file://home/emanuele/Pictures/detector.png
 
 
 This is a GUI aimed at detecting and cropping region of interest (ROI) for any kind of application field.
